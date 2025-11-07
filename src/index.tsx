@@ -69,14 +69,14 @@ app.get('/', (c) => {
                                 class="bg-green-500 hover:bg-green-600 text-white font-bold py-8 px-6 rounded-xl transform transition hover:scale-105">
                             <i class="fas fa-star text-3xl mb-2"></i>
                             <div class="text-2xl">初級</div>
-                            <div class="text-sm mt-2 opacity-90">反応時間: 0.5-0.8秒</div>
+                            <div class="text-sm mt-2 opacity-90">反応時間: 0.3-0.6秒</div>
                         </button>
                         <button onclick="selectDifficulty('medium')" 
                                 class="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-8 px-6 rounded-xl transform transition hover:scale-105">
                             <i class="fas fa-star text-3xl mb-2"></i>
                             <i class="fas fa-star text-3xl mb-2"></i>
                             <div class="text-2xl">中級</div>
-                            <div class="text-sm mt-2 opacity-90">反応時間: 0.4-0.7秒</div>
+                            <div class="text-sm mt-2 opacity-90">反応時間: 0.2-0.5秒</div>
                         </button>
                         <button onclick="selectDifficulty('hard')" 
                                 class="bg-red-500 hover:bg-red-600 text-white font-bold py-8 px-6 rounded-xl transform transition hover:scale-105">
@@ -84,7 +84,7 @@ app.get('/', (c) => {
                             <i class="fas fa-star text-3xl mb-2"></i>
                             <i class="fas fa-star text-3xl mb-2"></i>
                             <div class="text-2xl">上級</div>
-                            <div class="text-sm mt-2 opacity-90">反応時間: 0.3-0.6秒</div>
+                            <div class="text-sm mt-2 opacity-90">反応時間: 0.1-0.4秒</div>
                         </button>
                     </div>
                 </div>

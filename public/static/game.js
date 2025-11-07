@@ -14,9 +14,9 @@ let gameState = {
 
 // Difficulty settings (NPC reaction time in milliseconds)
 const difficultySettings = {
-    easy: { min: 500, max: 800, name: '初級', color: 'green' },
-    medium: { min: 400, max: 700, name: '中級', color: 'yellow' },
-    hard: { min: 300, max: 600, name: '上級', color: 'red' }
+    easy: { min: 300, max: 600, name: '初級', color: 'green' },
+    medium: { min: 200, max: 500, name: '中級', color: 'yellow' },
+    hard: { min: 100, max: 400, name: '上級', color: 'red' }
 };
 
 // Select difficulty
